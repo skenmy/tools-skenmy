@@ -9,6 +9,7 @@ const TOOLS = [
   { id: 'zipline', name: 'Zipline', subtitle: 'File and screenshot host that mints short links.', primary: 'https://z.skenmy.com', admin: null, repo: null, public: false },
   { id: 'ntfy', name: 'ntfy', subtitle: 'Push notifications — every alert on the box lands here.', primary: 'https://ntfy.skenmy.com', admin: null, repo: null, public: true },
   { id: 'atuin', name: 'Atuin', subtitle: 'Encrypted shell-history sync; only ciphertext is stored.', primary: 'https://atuin.skenmy.com', admin: null, repo: null, public: false },
+  { id: 'cuebook', name: 'cuebook', subtitle: 'LX cue book for chorus shows — score PDFs, cue side sheet, tap-to-follow (data stays in your browser).', primary: 'https://cuebook.skenmy.com', admin: null, repo: 'skenmy/cuebook', public: true },
 
   // ── Marathon tooling ──
   { id: 'schedule', name: 'Schedule Helper', subtitle: 'Marathon schedule tracker (Oengus / Horaro) with operator sync.', primary: 'https://schedule.skenmy.com', admin: null, repo: 'skenmy/schedule-helper', public: true },
